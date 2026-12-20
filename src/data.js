@@ -9,7 +9,7 @@ export const profile = {
   github: 'https://github.com/jometa9',
   email: 'joaquinmetayer@gmail.com',
   phone: '', // e.g. '+54 9 351 123 4567'. Empty = hidden.
-  cv: '/Fullstack_SE_Joaquin_Metayer.pdf',
+  cv: '/Full-Stack_SE_Joaquin_Metayer.pdf',
   avatar: '/avatar.jpg',
   banner: '/banner.svg',
   currentCompany: {

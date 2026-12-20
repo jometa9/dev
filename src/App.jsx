@@ -15,7 +15,7 @@ const NAV = [
 ]
 
 export default function App() {
-  const path = window.location.pathname.replace(/\/+$/, '')
+  const path = typeof window === 'undefined' ? '' : window.location.pathname.replace(/\/+$/, '')
   if (path === '/cv') {
     // /cv shows the PDF straight in the browser viewer, no app chrome
     window.location.replace(profile.cv)

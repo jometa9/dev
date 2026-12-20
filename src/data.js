@@ -11,7 +11,7 @@ export const profile = {
   phone: '', // e.g. '+54 9 351 123 4567'. Empty = hidden.
   cv: '/Fullstack_SE_Joaquin_Metayer.pdf',
   avatar: '/avatar.jpg',
-  banner: '/banner.png',
+  banner: '/banner.svg',
   currentCompany: {
     name: 'Mercado Libre',
     logo: '/mercadolibre.jpg',

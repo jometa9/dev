@@ -10,7 +10,7 @@ const list = (items) => (items.length > 1 ? `${items.slice(0, -1).join(', ')} an
 export function seoData() {
   const years = yearsOfExperience(experience)
   const city = profile.location.replace(/ Metropolitan Area$/, '')
-  const title = `${profile.name} · ${profile.headline}`
+  const title = `${profile.name} - ${profile.headline}`
   const description = `${profile.name} is a ${profile.headline} based in ${city} with ${years}+ years of experience building backend and full-stack systems with ${list(topSkills)}.`
   return { years, city, title, description }
 }
@@ -132,7 +132,7 @@ export function llmsTxt(site) {
   out.push('## Experience', '')
   for (const c of experience) {
     for (const r of c.roles) {
-      out.push(`### ${r.title} · ${c.company}`, '', `${range(r)}${r.location ? ` · ${r.location}` : ''}`, '')
+      out.push(`### ${r.title} - ${c.company}`, '', `${range(r)}${r.location ? ` - ${r.location}` : ''}`, '')
       if (r.description) out.push(r.description.trim(), '')
     }
   }
@@ -145,7 +145,7 @@ export function llmsTxt(site) {
   }
 
   out.push('## Certifications', '')
-  for (const c of certifications) out.push(`- ${c.name} · ${c.issuer}${c.issued ? ` · Issued ${formatMonth(c.issued)}` : ''}`)
+  for (const c of certifications) out.push(`- ${c.name} - ${c.issuer}${c.issued ? ` - Issued ${formatMonth(c.issued)}` : ''}`)
   out.push('', '## Skills', '')
   for (const g of skills) out.push(`- ${g.group}: ${g.items.join(', ')}`)
   out.push('', '## Languages', '', languages.map((l) => (l.level ? `${l.name} (${l.level})` : l.name)).join(', '), '')

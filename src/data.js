@@ -3,8 +3,8 @@
 export const profile = {
   name: 'Joaquin Metayer',
   verified: true,
-  headline: 'Backend Software Engineer at Mercado Libre',
-  location: 'Cordoba, Argentina',
+  headline: 'Software Engineer at Mercado Libre',
+  location: 'Cordoba, Argentina Metropolitan Area',
   linkedin: 'https://www.linkedin.com/in/joaquinmetayer/',
   github: 'https://github.com/jometa9',
   email: 'joaquinmetayer@gmail.com',
@@ -23,7 +23,7 @@ export const about =
   'I’m a software engineer at Mercado Libre with a background in distributed systems, software architecture, cloud infrastructure, and technical leadership. My experience spans e-commerce, financial technology, and the development of software products.\nI work extensively with AI, both as a core part of my daily engineering workflow and to build practical solutions for real-world engineering and business challenges. I enjoy translating complex business problems into technical solutions, from design to production.'
 
 // Shown in About like LinkedIn's "Top skills". Keep it to ~5.
-export const topSkills = ['Java', 'Go', 'TypeScript', 'React', 'AWS']
+export const topSkills = ['Node.js', 'Java', 'Go', 'Next.js', 'React', 'AWS', 'AI']
 
 // Dates: 'YYYY-MM'. end: null = Present. Duration is computed automatically.
 // Description: first lines = summary paragraph, lines starting with "- " = bullets.
@@ -39,7 +39,7 @@ export const experience = [
         type: 'Full-time',
         start: '2026-09',
         end: null,
-        location: 'Córdoba, Argentina · Hybrid',
+        location: 'Córdoba, Argentina - Hybrid',
         description: `- Develop and maintain Java and Go microservices in the Fakes team to prevent counterfeit product listings.
 - Work on cloud infrastructure using Fury, an internal platform backed by AWS and Google Cloud.
 - Contribute to React applications using the internal Nordic frontend framework.`,
@@ -55,7 +55,7 @@ export const experience = [
         title: 'Full-Stack Software Engineer',
         start: '2025-07',
         end: '2026-08',
-        location: 'Córdoba, Argentina · Remote',
+        location: 'Córdoba, Argentina - Remote',
         description: `Started in 2022 with long-term, project-based client engagements before becoming my primary professional activity.
 - Built B2B web applications using React, Next.js, TypeScript, and Node.js.
 - Designed service architecture, REST APIs, and real-time integrations.
@@ -73,7 +73,7 @@ export const experience = [
         title: 'Full-Stack Software Engineer',
         start: '2024-01',
         end: '2025-06',
-        location: 'Córdoba, Argentina · Hybrid',
+        location: 'Córdoba, Argentina - Hybrid',
         description: `- Developed and maintained online examination and course equivalency systems for Universidad Siglo 21.
 - Implemented features using React, Java, and Spring Boot, integrating REST APIs.
 - Contributed to application architecture and technical decisions in collaboration with cross-functional teams.`,
@@ -82,7 +82,7 @@ export const experience = [
         title: 'Frontend Engineer',
         start: '2023-01',
         end: '2023-12',
-        location: 'Córdoba, Argentina · Hybrid',
+        location: 'Córdoba, Argentina - Hybrid',
         description: `- Built Angular interfaces for online appointment scheduling services for the Municipality of Córdoba and the Government of Córdoba Province.
 - Integrated .NET backend services through REST APIs.
 - Collaborated with backend engineers and other contributors in an Agile environment.`,
@@ -98,7 +98,7 @@ export const experience = [
         title: 'Software Engineer',
         start: '2021-01',
         end: '2022-12',
-        location: 'Córdoba, Argentina · Remote',
+        location: 'Córdoba, Argentina - Remote',
         description: `- Translated client requirements into technical designs and delivered custom trading software for international clients.
 - Developed integrations for MetaTrader 4/5, NinjaTrader 8, and TradingView.
 - Implemented trade execution, position management, financial data processing, and automation tools using Python, C#, MQL4, and MQL5.`,
@@ -107,7 +107,7 @@ export const experience = [
         title: 'Software Developer',
         start: '2018-01',
         end: '2020-12',
-        location: 'Córdoba, Argentina · Remote',
+        location: 'Córdoba, Argentina - Remote',
         description: `- Built extensions for MetaTrader 4 and NinjaTrader 8 using MQL4 and C#.
 - Implemented market visualization and trade-management utilities within existing platforms.
 - Tested, debugged, and maintained platform-specific components.`,

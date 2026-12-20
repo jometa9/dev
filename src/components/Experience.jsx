@@ -20,7 +20,7 @@ function SingleRole({ item }) {
           <h3 className="entry-title">{r.title}</h3>
           <PresentBadge end={r.end} />
         </div>
-        <p className="entry-sub">{item.company}{r.type && ` · ${r.type}`}</p>
+        <p className="entry-sub">{item.company}{r.type && ` - ${r.type}`}</p>
         <p className="muted small">{dateRange(r.start, r.end)}</p>
         {r.location && <p className="muted small">{r.location}</p>}
         <Description text={r.description} collapsible />

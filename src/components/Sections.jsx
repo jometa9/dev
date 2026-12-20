@@ -17,7 +17,7 @@ export const Section = ({ title, meta, children, id, className = '' }) => (
 export const TopSkills = ({ items }) => (
   <div className="top-skills">
     <p className="top-skills-title">Top skills</p>
-    <p className="top-skills-list">{items.join(' • ')}</p>
+    <p className="top-skills-list">{items.join(' - ')}</p>
   </div>
 )
 
@@ -61,7 +61,7 @@ export const Certifications = ({ items }) => (
           <p className="entry-sub">{c.issuer}</p>
           {c.issued && (
             <p className="muted small">
-              Issued {formatMonth(c.issued)}{c.expires && ` · Expires ${formatMonth(c.expires)}`}
+              Issued {formatMonth(c.issued)}{c.expires && ` - Expires ${formatMonth(c.expires)}`}
             </p>
           )}
           {c.credentialId && <p className="muted small">Credential ID {c.credentialId}</p>}

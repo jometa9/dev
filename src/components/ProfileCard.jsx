@@ -22,7 +22,7 @@ export default function ProfileCard({ profile, years }) {
           {(email || phone) && (
             <p className="contact-line small">
               {email && <a href={`mailto:${email}`} className="link">{email}</a>}
-              {email && phone && <span className="muted"> · </span>}
+              {email && phone && <span className="muted"> - </span>}
               {phone && <a href={`tel:${phone.replace(/[^\d+]/g, '')}`} className="link">{phone}</a>}
             </p>
           )}

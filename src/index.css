@@ -178,7 +178,7 @@ ul { list-style: none; margin: 0; padding: 0; }
 @media (max-width: 960px) { .section-nav { top: 16px; } .section[id] { scroll-margin-top: 80px; } }
 @media (max-width: 576px) { .section-nav { top: 8px; } .section[id] { scroll-margin-top: 72px; } }
 .section-meta { font-size: 14px; font-weight: 400; color: var(--muted); margin-left: 8px; }
-.section-meta::before { content: '· '; }
+.section-meta::before { content: '- '; }
 .experience-years { font-size: 14px; font-weight: 600; color: var(--green); margin-top: 4px; }
 
 .top-skills { margin: 4px 0 20px; padding: 12px 16px; border-radius: var(--radius); background: color-mix(in srgb, var(--blue) 10%, var(--card)); }

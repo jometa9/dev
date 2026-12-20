@@ -29,7 +29,7 @@ export const formatDuration = (total) => {
 }
 
 export const dateRange = (start, end) =>
-  `${formatMonth(start)} - ${formatMonth(end)} · ${formatDuration(monthsBetween(start, end))}`
+  `${formatMonth(start)} - ${formatMonth(end)} - ${formatDuration(monthsBetween(start, end))}`
 
 export const totalDuration = (roles) => {
   const starts = roles.map((r) => r.start).sort()
